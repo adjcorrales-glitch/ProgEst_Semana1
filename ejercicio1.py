@@ -4,7 +4,7 @@ edad = int(input("Ingresa tu edad: "))
 carrera = str(input("Ingresa tu carrera: "))
 
 # Mostrar los datos
-print("ang--- DATOS PERSONALES ---")
+print("--- DATOS PERSONALES ---")
 print("Nombre:", nombre)
 print("Edad:", edad)
 print("Carrera:", carrera)
